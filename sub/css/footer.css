@@ -1,0 +1,110 @@
+/***footer*********************************/
+
+@charset "UTF-8";
+
+
+
+
+
+/* footer */
+footer {
+    width: 100%;
+    background-color: #eee;
+}
+
+footer .footer-top {
+    width: 100%;
+    border-bottom: 1px solid #ccc;
+}
+footer .footer-top .footer-lnb {
+    width: 90%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+footer .footer-top .footer-lnb a {
+    float: left;
+    padding-right: 50px;
+    line-height: 40px;
+    color: #888;
+    font-size: 13px;
+    font-size: 0.8125rem;
+    position: relative;
+}
+footer .footer-top .footer-lnb a:last-child {
+    padding-right: 0;
+}
+footer .footer-top .footer-lnb a~a:after {
+    content:"";
+    display: block;
+    width: 1px;
+    height: 35%;
+    background-color: #ccc;
+    position: absolute;
+    top: 50%;
+    left: -24.5px;
+    transform: translate(50%,-50%);
+}
+
+
+footer .footer-bottom {
+    width: 90%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding-bottom: 50px;
+    padding-top: 30px;
+}
+footer .footer-bottom address {
+    float: left;
+    width: 60%;
+    font-size: 14px;
+    font-size: 0.875rem;
+    color: #888;
+    line-height: 1.8;
+    font-style: normal;
+    word-break: keep-all;
+}
+footer .footer-bottom .lottegrp-wrap {
+    float: right;
+}
+
+footer .footer-bottom .lottegrp-wrap .lotte-grp select {
+    width: 195px;
+    height: 35px;
+    border: 1px solid #ccc;
+    outline: 0;
+    border-radius: 5px;
+    padding: 3px;
+    text-indent: 8px;
+    font-size: 14px;
+    font-size: 0.875rem;
+    color: #888;
+    background: #fff url(../image/07_footer/07_select_err.png) no-repeat 95% center;
+    appearance: none;
+}
+footer .footer-bottom .lottegrp-wrap .lotte-grp input {
+    width: auto;
+    height: 35px;
+    padding: 0 10px;
+    border: 1px solid #ccc;
+    background-color: #aaa;
+    color: #fff;
+    border-radius: 5px;
+}
+footer .footer-bottom .lottegrp-wrap .lotte-logo {
+    margin-top: 12px;
+    padding: 0 2px;
+}
+footer .footer-bottom .lottegrp-wrap .lotte-logo a:first-child {
+    float: left;
+}
+footer .footer-bottom .lottegrp-wrap .lotte-logo a:last-child {
+    float: right;
+}
+
+
+
+
+
+
+
+

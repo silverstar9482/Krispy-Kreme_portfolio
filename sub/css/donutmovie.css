@@ -1,0 +1,417 @@
+@charset "utf-8";
+
+/****sub1-1_brandstory*****************************************/
+
+
+
+/* top-banner */
+
+article.top-banner {
+    margin-top: 100px;
+    width: 100%;
+}
+
+article.top-banner .top-wrap {
+    width: 100%;
+    height: 550px;
+    background: url(../sub_image/sub1-1_brandstory/sub1_bg-top-banner.jpg) no-repeat center top/cover;
+}
+article.top-banner .top-wrap h2 {
+    width: 100%;
+    line-height: 500px;
+    text-align: center;
+    font-size: 46px;
+    font-size: 2.875rem;
+    color: rgba(255,255,255,0.6);
+    font-family: 'Montserrat', sans-serif;
+}
+article.top-banner .top-wrap .location-wrap {
+    width:100%;
+    height: 50px;
+    background-color: rgba(0,0,0,0.5);
+}
+article.top-banner .top-wrap .location-wrap .location {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+article.top-banner .top-wrap .location-wrap .location > li {
+    font-size: 18px;
+    font-size: 1.125rem;
+    line-height: 50px;
+    position: relative;
+}
+article.top-banner .top-wrap .location-wrap .location > li > a {
+    color: rgba(255,255,255,0.5);
+    padding: 0 15px;
+    border-left: 1px solid rgba(255,255,255,0.2);
+}
+
+article.top-banner .top-wrap .location-wrap .location > .home > a {
+    width: 23px;
+    height: 50px;
+    background: url(../sub_image/sub1-1_brandstory/sub1_home_icon.png) no-repeat center;
+    font-size: 0;
+}
+
+article.top-banner .top-wrap .location-wrap .location > li:nth-child(2) > a {
+    width: 120px;
+    background: url(../sub_image/sub1-1_brandstory/drop_down_icon.png) no-repeat right 15px center;
+}
+
+article.top-banner .top-wrap .location-wrap .location > li:last-child > a {
+    width: 150px;
+    background: url(../sub_image/sub1-1_brandstory/drop_down_icon.png) no-repeat right 15px center;
+    border-right: 1px solid rgba(255,255,255,0.2);
+}
+
+.location-wrap .location > li > .sub-location {
+    width: 100%;
+    padding: 7px 0;
+    background-color: #fff;
+    border: 1px solid #aaa;
+    border-top: 0;
+    position: absolute;
+    display: none;
+}
+.location-wrap .location > li > .sub-location li {
+    float: none;
+    line-height: 40px;
+}
+.location-wrap .location > li > .sub-location li a {
+    padding: 0 15px;
+    color: #888;
+}
+
+
+
+/* quick-tap */
+
+article.quick-tap {
+    width: 100%;
+}
+
+article.quick-tap .tap-btn {
+    width: 100%;
+    margin: 100px 0;
+}
+article.quick-tap .tap-btn ul {
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    font-size: 1.25rem;
+}
+
+article.quick-tap .tap-btn ul li a {
+    text-align: center;
+    line-height: 2;
+    padding: 0 20px;
+    border-bottom: 1px solid #ccc;
+    color: #999;
+}
+
+article.quick-tap .tap-btn ul li a.onbtn {
+    border-bottom: 3px solid rgb(0,112,74);
+    color: rgb(0,112,74);
+}
+
+
+
+/* donutmovie */
+article.movie {
+    text-align: center;
+}
+article.movie > .container {
+    padding-bottom: 300px;
+    background: url(../sub_image/sub1-3_donut_movie/point_donut_icon.png) no-repeat bottom 125px center/auto 50px;
+}
+article.movie .youtube {
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+}
+article.movie .youtube iframe {}
+
+article.movie .movie-tit {
+    width: 100%;
+    margin: 70px 0;
+    text-align: center;
+}
+article.movie .movie-tit h2 {
+    font-size: 30px;
+    font-size: 1.875rem;
+    line-height: 1.4;
+    margin-bottom: 30px;
+}
+article.movie .movie-tit h2 span {
+    font-size: 36px;
+    font-size: 2.25rem;
+    color: rgb(208, 17, 43);
+}
+article.movie .movie-tit p {
+    width: 100%;
+    color: #999;
+    line-height: 1.5;
+    font-size: 18px;
+    font-size: 1.125rem;
+}
+
+article.movie .ps-des p {
+    text-align: center;
+    display: inline-block;
+    background-color: rgb(0,112,74);
+    padding: 10px 20px;
+    border-radius: 100px;
+    color: #fff;
+    font-size: 14px;
+    font-size: 0.875rem;
+}
+
+article.movie .donutmovie {
+    width: 100%;
+    height: 500px;
+    padding: 50px 0;
+    background: url(../sub_image/sub1-3_donut_movie/middle_bg.jpg) no-repeat top/cover;
+    position: relative;
+    color: #fff;
+}
+
+article.movie .donutmovie::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 40px;
+    background: url(../sub_image/sub1-3_donut_movie/triangle.png) no-repeat top/auto 30px;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+article.movie .donutmovie::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 35px;
+    background: url(../sub_image/sub1-3_donut_movie/bg_middle_dotted.png) repeat-x top/auto 27px;
+    position: absolute;
+    top: 100%;
+}
+
+article.movie .donutmovie .donutmovie-img {
+    float: left;
+    width: 48%;
+    height: 500px;
+}
+article.movie .donutmovie .donutmovie-img img {
+    width: 100%;
+    display: block;
+    position: relative;
+    top: -10px;
+    left: -30px;
+}
+
+article.movie .donutmovie .donutmovie-des {
+    float: right;
+    width: 52%;
+    box-sizing: border-box;
+    text-align: left;
+    vertical-align: middle;
+    display: inline-block;
+    margin-top: 20px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translateX(-20px) translateY(-50%);
+}
+article.movie .donutmovie .donutmovie-des h3 {
+    width: 100%;
+    font-size: 36px;
+    font-size: 2.25rem;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+article.movie .donutmovie .donutmovie-des h3 span {
+    color: rgb(255, 226, 64);
+}
+article.movie .donutmovie .donutmovie-des p {
+    word-break: keep-all;
+    width: 100%;
+    max-width: 650px;
+    font-size: 18px;
+    font-size: 1.125rem;
+    line-height: 1.7;
+    letter-spacing: -0.3px;
+    font-weight: 400;
+}
+article.movie .donutmovie .donutmovie-des p strong {
+    padding: 20px 0;
+    font-size: 24px;
+    font-size: 1.5rem;
+    display: inline-block;
+}
+article.movie .donutmovie .donutmovie-des a {
+    color: #fff;
+    border: 1px solid #fff;
+    border-radius: 100px;
+    display: inline-block;
+    padding: 10px 50px 10px 20px;
+    font-size: 18px;
+    font-size: 1.125rem;
+    background: url(../sub_image/sub1-3_donut_movie/arrow_small_white.png) no-repeat right 20px center;
+}
+article.movie .donutmovie .donutmovie-des a:hover {
+    color:rgba(0,112,74, 1);
+    background: url(../sub_image/sub1-3_donut_movie/arrow_small_green.png) no-repeat right 20px center;
+    background-color: #fff;
+}
+
+
+article.bake {
+    width: 100%;
+    margin-top: 300px;
+    position: relative;
+}
+article.bake::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 50px;
+    background: url(../sub_image/sub1-3_donut_movie/point_donut_icon.png) no-repeat center/auto 50px;
+    position: absolute;
+    top: -125px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+article.bake h2 {
+    width: 100%;
+    text-align: center;
+    font-size: 36px;
+    font-size: 2.25rem;
+    margin-bottom: 70px;
+}
+article.bake h2 span {
+    color: rgb(208, 17, 43);
+}
+
+article.bake .bake-content {
+    width: 100%;
+    text-align: center;
+}
+article.bake .bake-content li {
+    width: 30%;
+    height: 400px;
+    margin-left: 5%;
+    margin-bottom: 30px;
+}
+article.bake .bake-content li:first-child{
+    margin-left: 0;
+}
+article.bake .bake-content li:nth-child(4) {
+    margin-left: 0;
+}
+
+article.bake .bake-content li .bake-tit {
+    width: 100%;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+article.bake .bake-content li .bake-tit img {
+    width: 100%;
+}
+article.bake .bake-content li .bake-tit p {
+    width: 100%;
+    line-height: 50px;
+    background-color: rgba(0,112,74, 0.7);
+    color: #fff;
+    font-size: 20px;
+    font-size: 1.25rem;
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+article.bake .bake-content li .bake-des {
+    margin-top: 20px;
+    line-height: 1.4;
+    text-align: left;
+    word-break: keep-all;
+    letter-spacing: -0.7px;
+}
+
+
+article.quick-bar {
+    width: 100%;
+    margin-top: 50px;
+}
+article.quick-bar ul {
+    width: 100%;
+}
+article.quick-bar ul li {
+    width: 50%;
+    height: 250px;
+    color: #fff;
+}
+article.quick-bar ul li.con1 {
+    background-color: #333;
+}
+article.quick-bar ul li.con1 .con-txt {
+    float: right;
+    width: 645px;
+    height: 100%;
+    padding-top: 63px;
+    box-sizing: border-box;
+}
+article.quick-bar ul li.con1 h3 {
+    height: 43px;
+    font-size: 30px;
+    font-size: 1.875rem;
+    margin-bottom: 20px;
+    background: url(../sub_image/sub1-3_donut_movie/des_donut_icon.png) no-repeat left;
+    line-height: 40px;
+    padding-left: 50px;
+}
+article.quick-bar ul li.con1 p {
+    font-size: 16px;
+    font-size: 1rem;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+article.quick-bar ul li.con2 {
+    background-color: rgb(208, 17, 43);
+}
+article.quick-bar ul li.con2 a {
+    color: #fff;
+    height: 100%;
+    padding-left: 5%;
+    box-sizing: border-box;
+    padding-top: 55px;
+    background: url(../sub_image/sub1-3_donut_movie/bg_point_icon.png) no-repeat left 350px center;
+}
+article.quick-bar ul li.con2 a h3 {
+    font-size: 30px;
+    font-size: 1.875rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+article.quick-bar ul li.con2 a div {
+    width: 47px;
+    height: 18px;
+}
+article.quick-bar ul li.con2 a div img {
+    width: 100%;
+    display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
